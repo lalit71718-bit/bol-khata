@@ -44,6 +44,8 @@ npm test
 | Part | File |
 | --- | --- |
 | Sale parser (Hindi and English number words, rupee amount, udhaar) | `lib/parse.js` |
+| Voice commands (udhaar, payment, balance, today's total, undo) | `lib/commands.js` |
+| Customer balances and spoken labels | `lib/ledger.js` |
 | HTTP server, JSON storage, validation | `server.js` |
 | Voice UI and confirmation screen | `public/index.html`, `public/app.js`, `public/styles.css` |
 | Docker setup | `Dockerfile`, `docker-compose.yml` |
@@ -55,3 +57,9 @@ Saved entries go to `data/entries.json` (mounted as a volume in Docker).
 - Parsing is rule-based. It handles simple "quantity item" phrases, not full sentences.
 - Speech accuracy depends on the browser and background noise.
 - Storage is a single JSON file, which suits one shop on one device.
+
+## Hackathon
+
+Bol Khata was built for the India Runs on Voice Grand Finale, organized by Scaler School of Technology × Wispr Flow. It was my second voice AI hackathon.
+
+![Certificate of participation](certificates/india-runs-on-voice-grand-finale.jpg)
